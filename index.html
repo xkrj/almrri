@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>SMARK PANEL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>SMARK VIP PANEL</h1>
+        <select id="serviceType">
+            <option value="yt">لايكات يوتيوب</option>
+            <option value="tk_l">لايكات تيك توك</option>
+            <option value="ins">حفظ انستغرام</option>
+            <option value="tk_v">مشاهدات تيك توك</option>
+        </select>
+        <input type="text" id="targetLink" placeholder="ضع الرابط هنا">
+        <button onclick="executeBoost()">بدء الرشق</button>
+        <div id="status">>> جاهز..</div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
